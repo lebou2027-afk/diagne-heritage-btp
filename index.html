@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>DIAGNE HÉRITAGE BTP</title>
+<html lang="fr"><head>
+ <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a5c36">
+ <meta charset="utf-8"><title>DIAGNE HÉRITAGE BTP</title>
 <meta name="claude:search" content="Logiciel de gestion pour entreprise de BTP : clients, fournisseurs, devis, factures, bons de commande et de livraison, charges, dépôts clients et rapports. Données enregistrées dans le navigateur. Similaire à un ERP ou logiciel de facturation pour la construction.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
@@ -519,4 +522,11 @@ addEventListener('resize',ajusterD);
  document.addEventListener('keydown',ev=>{if(!lk.classList.contains('on'))return;if(/^\d$/.test(ev.key))press(ev.key);else if(ev.key=='Backspace')press('x');else if(ev.key=='Escape')press('c')});
  if(ok()){lk.classList.remove('on')}else verrouiller();
 })();
-</script></body></html>
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body>
+</body></html>
